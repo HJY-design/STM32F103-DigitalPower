@@ -1,0 +1,2460 @@
+{
+  "date": "2026-10-30",
+  "builds": [
+    {
+      "toolchain": "keil",
+      "target": "BringUp",
+      "rom_bytes": 20540,
+      "hex_sha256": "cf72f01db8d81f0216839982e6e30528c34e43a20fda9a694448dab78657096a",
+      "initial_sp": "0x200019b0",
+      "reset_vector": "0x8000101",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 6576,
+      "console_irq": {
+        "usart1_vector": "0x8001801",
+        "usart3_unused_vector": "0x800011b",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "keil",
+      "target": "Control",
+      "rom_bytes": 20836,
+      "hex_sha256": "898123eaaeac47531b4eb296dcc03c49338adc02e7cb76492ce197616d3ab19f",
+      "initial_sp": "0x200019b0",
+      "reset_vector": "0x8000101",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 6576,
+      "console_irq": {
+        "usart1_vector": "0x8001801",
+        "usart3_unused_vector": "0x800011b",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "keil",
+      "target": "MaxPower",
+      "rom_bytes": 26592,
+      "hex_sha256": "83508b4157b700edb3233b16d2a399752dc4db2b33caaed9e55dfc66784a93a0",
+      "initial_sp": "0x200019e8",
+      "reset_vector": "0x8000101",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 6632,
+      "console_irq": {
+        "usart1_vector": "0x800181d",
+        "usart3_unused_vector": "0x800011b",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "keil",
+      "target": "MaxPower67_R20k_L47",
+      "rom_bytes": 26596,
+      "hex_sha256": "e7887d54ff7a7fc6fb30ccaaa1779843cdf749bcd6814be4285bb47e63bd1810",
+      "initial_sp": "0x200019e8",
+      "reset_vector": "0x8000101",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 6632,
+      "console_irq": {
+        "usart1_vector": "0x800181d",
+        "usart3_unused_vector": "0x800011b",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "gcc",
+      "target": "BringUp",
+      "rom_bytes": 25736,
+      "hex_sha256": "8d50fa57702619f21b907b83dcc0b9577f58147c02028375dbdd3be14bb5997f",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x8004f3d",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 7216,
+      "console_irq": {
+        "usart1_vector": "0x8000671",
+        "usart3_unused_vector": "0x8004f85",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "gcc",
+      "target": "Control",
+      "rom_bytes": 26092,
+      "hex_sha256": "0d8f4cf5fbb374438743b76b7d02331ba7a40f8e0669dbf05b938dc33becf49d",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x80050a5",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 7216,
+      "console_irq": {
+        "usart1_vector": "0x80007d5",
+        "usart3_unused_vector": "0x80050ed",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "gcc",
+      "target": "MaxPower",
+      "rom_bytes": 33572,
+      "hex_sha256": "cff8f6770ed83ef78e5c718b300a8484c030f04b2fe4483e6b193f88b5f389ea",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x8006485",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 7280,
+      "console_irq": {
+        "usart1_vector": "0x8000d29",
+        "usart3_unused_vector": "0x80064cd",
+        "usart1_handler_linked": true
+      }
+    },
+    {
+      "toolchain": "gcc",
+      "target": "MaxPower67_R20k_L47",
+      "rom_bytes": 33592,
+      "hex_sha256": "e7b6e7faa9fa4bd1ae274af3b3fd00c87e31af93767b60fee88d61ff31bafb3e",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x8006495",
+      "hex_bin_consistent": true,
+      "ram_bytes_with_stack_heap": 7280,
+      "console_irq": {
+        "usart1_vector": "0x8000d29",
+        "usart3_unused_vector": "0x80064dd",
+        "usart1_handler_linked": true
+      }
+    }
+  ],
+  "logic_results": {
+    "tests": {
+      "checks": 6850,
+      "failures": 0,
+      "plant_cases": 11,
+      "results": "MODEL set=2000mV R=20.0ohm limit=300mA -> 2.002V 0.100A peakL=0.816A fault=0x0 ms=6150\nMODEL set=5000mV R=50.0ohm limit=300mA -> 5.014V 0.100A peakL=0.696A fault=0x0 ms=6750\nMODEL set=12000mV R=100.0ohm limit=300mA -> 12.025V 0.120A peakL=0.898A fault=0x0 ms=8150\nMODEL set=20000mV R=100.0ohm limit=300mA -> 20.021V 0.200A peakL=0.932A fault=0x0 ms=9750\nMODEL set=30000mV R=200.0ohm limit=300mA -> 30.009V 0.150A peakL=1.714A fault=0x0 ms=11750\nMODEL set=5000mV R=10.0ohm limit=150mA -> 1.503V 0.150A peakL=0.549A fault=0x0 ms=6750\nMODEL set=5000mV R=100000.0ohm limit=300mA -> 5.039V 0.000A peakL=0.549A fault=0x0 ms=6750\nMODEL set=30000mV R=100000.0ohm limit=300mA -> 30.045V 0.000A peakL=0.568A fault=0x0 ms=11750\nMODEL set=5000mV R=5.0ohm limit=1000mA -> 4.933V 0.987A peakL=2.039A fault=0x0 ms=6750\nMODEL set=30000mV R=45.0ohm limit=1000mA -> 29.908V 0.665A peakL=2.543A fault=0x0 ms=11750\nMODEL set=5000mV R=100000.0ohm limit=300mA -> 5.058V 0.000A peakL=0.925A fault=0x0 ms=6750\nCHECKS=6850 FAILURES=0\n",
+      "sha256": "5231fe650e796bd584874b30b2f6950c29c3be868f0fac3dedfd23eb4fd692cc"
+    },
+    "tests_maxpower": {
+      "checks": 17411611,
+      "failures": 0,
+      "plant_cases": 13,
+      "results": "LIMITS source_mA=3000 R39=16000ohm Lmin=17600nH\nCAP,2000,2607,53820,58500,699,3851\nCAP,5000,2640,53820,58500,666,3851\nCAP,10000,2430,53820,58500,879,3851\nCAP,12000,2429,53820,58500,880,3851\nCAP,15000,2495,53820,58500,813,3851\nCAP,20000,2310,53820,58500,975,3851\nCAP,24000,1835,53820,58500,1080,3851\nCAP,30000,1170,53820,58500,1543,3851\nMODEL MAX set=2000mV R=20.00 limit=300 -> 2.011V 0.101A peakL=0.568A sync=0 faults=0x0 effective=300 control_ticks=26600\nMODEL MAX set=5000mV R=50.00 limit=300 -> 4.980V 0.100A peakL=0.604A sync=0 faults=0x0 effective=300 control_ticks=29000\nMODEL MAX set=12000mV R=100.00 limit=300 -> 12.005V 0.120A peakL=0.856A sync=0 faults=0x0 effective=300 control_ticks=34600\nMODEL MAX set=20000mV R=100.00 limit=300 -> 19.965V 0.200A peakL=1.168A sync=0 faults=0x0 effective=300 control_ticks=41000\nMODEL MAX set=30000mV R=200.00 limit=300 -> 29.964V 0.150A peakL=0.946A sync=0 faults=0x0 effective=300 control_ticks=49000\nMODEL MAX set=5000mV R=10.00 limit=150 -> 1.500V 0.150A peakL=0.638A sync=0 faults=0x0 effective=150 control_ticks=29000\nMODEL MAX set=5000mV R=100000.00 limit=300 -> 5.026V 0.000A peakL=0.568A sync=0 faults=0x0 effective=300 control_ticks=29000\nMODEL MAX set=30000mV R=100000.00 limit=300 -> 30.027V 0.000A peakL=0.568A sync=0 faults=0x0 effective=300 control_ticks=49000\nMODEL MAX set=5000mV R=2.00 limit=5000 -> 5.000V 2.500A peakL=3.044A sync=11223481 faults=0x0 effective=2627 control_ticks=29000\nMODEL MAX set=12000mV R=4.00 limit=5000 -> 9.715V 2.429A peakL=3.171A sync=11313271 faults=0x0 effective=2429 control_ticks=34600\nMODEL MAX set=20000mV R=7.00 limit=5000 -> 15.465V 2.209A peakL=4.491A sync=9285579 faults=0x0 effective=2310 control_ticks=41000\nMODEL MAX set=30000mV R=15.00 limit=5000 -> 17.557V 1.170A peakL=2.887A sync=0 faults=0x0 effective=1170 control_ticks=49000\nMODEL MAX set=5000mV R=100000.00 limit=1000 -> 5.125V 0.000A peakL=3.980A sync=4006432 faults=0x0 effective=1000 control_ticks=29000\nCHECKS=17411611 FAILURES=0\n",
+      "sha256": "bde8c9c673240cf540a27c26a9c20b97dbcc12e98cf28c5ec87797f5583a7eaa"
+    },
+    "tests_fullpower": {
+      "checks": 17411611,
+      "failures": 0,
+      "plant_cases": 13,
+      "results": "LIMITS source_mA=3350 R39=20000ohm Lmin=37600nH\nCAP,2000,4657,60260,65500,327,5563\nCAP,5000,4671,60260,65500,312,5563\nCAP,10000,4573,60260,65500,412,5563\nCAP,12000,4573,60260,65500,412,5563\nCAP,15000,4017,60260,65500,381,5563\nCAP,20000,3013,60260,65500,456,5563\nCAP,24000,2510,60260,65500,506,5563\nCAP,30000,2008,60260,65500,723,5563\nMODEL MAX set=2000mV R=20.00 limit=300 -> 2.001V 0.100A peakL=0.305A sync=0 faults=0x0 effective=300 control_ticks=26600\nMODEL MAX set=5000mV R=50.00 limit=300 -> 4.987V 0.100A peakL=0.376A sync=0 faults=0x0 effective=300 control_ticks=29000\nMODEL MAX set=12000mV R=100.00 limit=300 -> 12.000V 0.120A peakL=0.498A sync=0 faults=0x0 effective=300 control_ticks=34600\nMODEL MAX set=20000mV R=100.00 limit=300 -> 20.000V 0.200A peakL=0.836A sync=0 faults=0x0 effective=300 control_ticks=41000\nMODEL MAX set=30000mV R=200.00 limit=300 -> 30.016V 0.150A peakL=0.620A sync=0 faults=0x0 effective=300 control_ticks=49000\nMODEL MAX set=5000mV R=10.00 limit=150 -> 1.500V 0.150A peakL=0.381A sync=0 faults=0x0 effective=150 control_ticks=29000\nMODEL MAX set=5000mV R=100000.00 limit=300 -> 5.027V 0.000A peakL=0.266A sync=0 faults=0x0 effective=300 control_ticks=29000\nMODEL MAX set=30000mV R=100000.00 limit=300 -> 30.026V 0.000A peakL=0.266A sync=0 faults=0x0 effective=300 control_ticks=49000\nMODEL MAX set=5000mV R=2.00 limit=5000 -> 4.998V 2.499A peakL=2.779A sync=12067836 faults=0x0 effective=4665 control_ticks=29000\nMODEL MAX set=12000mV R=4.00 limit=5000 -> 11.997V 2.999A peakL=3.379A sync=11772744 faults=0x0 effective=4573 control_ticks=34600\nMODEL MAX set=20000mV R=7.00 limit=5000 -> 19.997V 2.857A peakL=3.352A sync=11196404 faults=0x0 effective=3012 control_ticks=41000\nMODEL MAX set=30000mV R=15.00 limit=5000 -> 29.835V 1.989A peakL=3.659A sync=6219065 faults=0x0 effective=2008 control_ticks=49000\nMODEL MAX set=5000mV R=100000.00 limit=1000 -> 5.057V 0.000A peakL=3.216A sync=4006674 faults=0x0 effective=1000 control_ticks=29000\nCHECKS=17411611 FAILURES=0\n",
+      "sha256": "ec032f8eb841b4dd2b76f1f45935971aa36fdab91fdc649a31bd7ee3eb2e2b52"
+    }
+  },
+  "startup_results": {
+    "BringUp": {
+      "checks": 2330,
+      "failures": 0,
+      "results": "STARTUP control=0 maxpower=0 wait_ms=250 settle_ms=300\nPRECHARGE wait_ms=2500 stable_ms=50 timeout_ms=5000 threshold_mv=18000\nCHECKS=2330 FAILURES=0\n",
+      "sha256": "dfcbf0c66481d068d7a8a4d158c042f7cc7efe62538986a5a1468b46a10f4d2e"
+    },
+    "Control": {
+      "checks": 2429,
+      "failures": 0,
+      "results": "STARTUP control=1 maxpower=0 wait_ms=250 settle_ms=300\nPRECHARGE wait_ms=2500 stable_ms=50 timeout_ms=5000 threshold_mv=18000\nCHECKS=2429 FAILURES=0\n",
+      "sha256": "645398f9f2702a3167026f2c6c29230b831ce0203daccd9ec0048e9203e361e9"
+    },
+    "MaxPower": {
+      "checks": 2429,
+      "failures": 0,
+      "results": "STARTUP control=1 maxpower=1 wait_ms=250 settle_ms=300\nPRECHARGE wait_ms=2500 stable_ms=50 timeout_ms=5000 threshold_mv=18000\nCHECKS=2429 FAILURES=0\n",
+      "sha256": "cb23f9f71d3315b85b847bdcb721fe6fd361f33ebc91ba53f5f6637b3a009d06"
+    },
+    "MaxPower67_R20k_L47": {
+      "checks": 2429,
+      "failures": 0,
+      "results": "STARTUP control=1 maxpower=1 wait_ms=250 settle_ms=300\nPRECHARGE wait_ms=2500 stable_ms=50 timeout_ms=5000 threshold_mv=18000\nCHECKS=2429 FAILURES=0\n",
+      "sha256": "cb23f9f71d3315b85b847bdcb721fe6fd361f33ebc91ba53f5f6637b3a009d06"
+    }
+  },
+  "arm_runtime_results": {
+    "gcc": {
+      "engine": "Unicorn Cortex-M3",
+      "toolchain": "gcc",
+      "electrically_verified": false,
+      "results": [
+        {
+          "profile": "BringUp",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 4294967295,
+          "observed_ms": 0,
+          "expected_ms": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2114,
+          "stack_bytes": 184
+        },
+        {
+          "profile": "BringUp",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 922,
+          "stack_bytes": 152,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 4095,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "BringUp",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 30016,
+          "stack_bytes": 1448,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "Control",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 4294967295,
+          "observed_ms": 0,
+          "expected_ms": 0
+        },
+        {
+          "profile": "Control",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "Control",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2114,
+          "stack_bytes": 184
+        },
+        {
+          "profile": "Control",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 1194,
+          "stack_bytes": 152,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "Control",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "Control",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 29984,
+          "stack_bytes": 1448,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "MaxPower",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 1073741823,
+          "observed_ms": 1073741824,
+          "expected_ms": 1073741824
+        },
+        {
+          "profile": "MaxPower",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2212,
+          "stack_bytes": 184
+        },
+        {
+          "profile": "MaxPower",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 5343,
+          "stack_bytes": 384,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "MaxPower",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 35784,
+          "stack_bytes": 1448,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 1073741823,
+          "observed_ms": 1073741824,
+          "expected_ms": 1073741824
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2212,
+          "stack_bytes": 184
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 5325,
+          "stack_bytes": 384,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 35784,
+          "stack_bytes": 1448,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        }
+      ],
+      "runner_sha256": "32b1a8b5c14f43fe5927521a9b9eb2fffc3f0359c6d5014f621fdd5128731e1d",
+      "checks": 86,
+      "failures": 0,
+      "elf_sha256": {
+        "BringUp": "443c4cd1426f73c7b871edcd2909a8b1955ab60c72ccbdb17c5cc65b93a7db83",
+        "Control": "f5bac8f172311d0416cb650218938d0280b5b2c0a4fbd5e96ba55a6542770ef7",
+        "MaxPower": "c0e02ec7598782fd1196195031d6c06a819f2b340c15caf4b914386f4996cec6",
+        "MaxPower67_R20k_L47": "c2e8048985f4951b2d4063bafc709adf44b932281c94a737667078a6b5bf80b5"
+      }
+    },
+    "keil": {
+      "engine": "Unicorn Cortex-M3",
+      "toolchain": "keil",
+      "electrically_verified": false,
+      "results": [
+        {
+          "profile": "BringUp",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 4294967295,
+          "observed_ms": 0,
+          "expected_ms": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2607,
+          "stack_bytes": 104
+        },
+        {
+          "profile": "BringUp",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 15698,
+          "stack_bytes": 176,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 4095,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "BringUp",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "BringUp",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "BringUp",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0
+        },
+        {
+          "profile": "BringUp",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 43445,
+          "stack_bytes": 1064,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "Control",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 4294967295,
+          "observed_ms": 0,
+          "expected_ms": 0
+        },
+        {
+          "profile": "Control",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "Control",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2607,
+          "stack_bytes": 104
+        },
+        {
+          "profile": "Control",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 16018,
+          "stack_bytes": 176,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "Control",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "Control",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "Control",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "Control",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "Control",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 43379,
+          "stack_bytes": 1064,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "MaxPower",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 1073741823,
+          "observed_ms": 1073741824,
+          "expected_ms": 1073741824
+        },
+        {
+          "profile": "MaxPower",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2713,
+          "stack_bytes": 104
+        },
+        {
+          "profile": "MaxPower",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 11576,
+          "stack_bytes": 316,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "MaxPower",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "MaxPower",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "MaxPower",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 48059,
+          "stack_bytes": 1064,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "control_counter_rollover",
+          "passed": true,
+          "before_ms": 1073741823,
+          "observed_ms": 1073741824,
+          "expected_ms": 1073741824
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "millisecond_uint32_wrap",
+          "passed": true,
+          "observed_ms": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_9",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_10",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_100",
+          "passed": true,
+          "expired": true,
+          "moe": false,
+          "watchdog_fed": false,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_control_stall_4294967292",
+          "passed": true,
+          "expired": false,
+          "moe": true,
+          "watchdog_fed": true,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "pg_loss_during_pwm_start",
+          "passed": true,
+          "enabled_outputs_with_pg_invalid": false,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "linked_gpio_uart_mapping",
+          "passed": true,
+          "usart1_brr": 625,
+          "afio_mapr": "0x2000004",
+          "usart1_irq_priority": 2,
+          "tim2_irq_priority": 3,
+          "gpiob_crl": "0x8b000088",
+          "gpiob_crh": "0x33380077",
+          "instructions": 2713,
+          "stack_bytes": 104
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "compiled_control_path",
+          "passed": true,
+          "fault": 0,
+          "instructions": 11555,
+          "stack_bytes": 316,
+          "vin_mv": 19994,
+          "vout_mv": 5001,
+          "voltage_guard_raw": 432,
+          "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_None",
+          "passed": true,
+          "accepted_output_commands": [
+            1
+          ],
+          "receiver_error_at_byte": null
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_3",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 3
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "serial_error_mid_poll_9",
+          "passed": true,
+          "accepted_output_commands": [],
+          "receiver_error_at_byte": 9
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_0",
+          "passed": true,
+          "requested_fault": 0,
+          "fault": 0
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_1",
+          "passed": true,
+          "requested_fault": 1,
+          "fault": 1
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_2",
+          "passed": true,
+          "requested_fault": 2,
+          "fault": 2
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_64",
+          "passed": true,
+          "requested_fault": 64,
+          "fault": 64
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_128",
+          "passed": true,
+          "requested_fault": 128,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_256",
+          "passed": true,
+          "requested_fault": 256,
+          "fault": 256
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "emergency_stop_512",
+          "passed": true,
+          "requested_fault": 512,
+          "fault": 512
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "nmi_during_output_enable_store",
+          "passed": true,
+          "moe": false,
+          "enabled_channels": 0,
+          "fault": 128
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "normal_stop_then_restart",
+          "passed": true,
+          "moe": true,
+          "enabled_channels": 85
+        },
+        {
+          "profile": "MaxPower67_R20k_L47",
+          "case": "foreground_status_stack",
+          "passed": true,
+          "instructions": 48059,
+          "stack_bytes": 1064,
+          "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+        }
+      ],
+      "runner_sha256": "32b1a8b5c14f43fe5927521a9b9eb2fffc3f0359c6d5014f621fdd5128731e1d",
+      "checks": 86,
+      "failures": 0,
+      "elf_sha256": {
+        "BringUp": "6107764afbb85f5a5182053b87d94ee1f1913d86c364aab843ca537ea78e2d53",
+        "Control": "72f5d20b1b928f41c38fd29107c1e97990f9150db41b082c74a095733b078497",
+        "MaxPower": "254acdae75e2888fca88d2e81d4ba0116a9b2e409df0239fe3c6424950d79b42",
+        "MaxPower67_R20k_L47": "ccec800d169c8f0723812ac07c8a324af852e490ceda50ab0587aa9765f24d42"
+      }
+    }
+  },
+  "hardware_baseline": {
+    "review_date": "2026-10-23",
+    "source_archive": {
+      "name": "Altium_数字电源_2026-10-16.zip",
+      "bytes": 1547681,
+      "sha256": "21b721f059cf9b2e85a3a45c82df1e31a9ead650ede74073d9d2bbba3b0b9245"
+    },
+    "scope": "SCH/PCB export connection review; not assembled hardware measurements",
+    "io": {
+      "oled_scl": {
+        "gpio": "PB8",
+        "mcu_pin": 45,
+        "net": "I2C1-SCL",
+        "connector": "U7.3",
+        "driver": "software I2C open drain"
+      },
+      "oled_sda": {
+        "gpio": "PB9",
+        "mcu_pin": 46,
+        "net": "I2C1-SDA",
+        "connector": "U7.4",
+        "driver": "software I2C open drain"
+      },
+      "console_tx": {
+        "gpio": "PB6",
+        "mcu_pin": 42,
+        "net": "USART1_TX",
+        "connector": "H2.1",
+        "driver": "USART1 remap"
+      },
+      "console_rx": {
+        "gpio": "PB7",
+        "mcu_pin": 43,
+        "net": "USART1_RX",
+        "connector": "H2.2",
+        "driver": "USART1 remap"
+      }
+    },
+    "oled": {
+      "controller": "SSD1306",
+      "width": 128,
+      "height": 32,
+      "probe_7bit_addresses": [
+        "0x3C",
+        "0x3D"
+      ],
+      "pullups": "on module, confirmed by user"
+    },
+    "console": {
+      "peripheral": "USART1",
+      "remap": true,
+      "baud": 115200,
+      "data_bits": 8,
+      "stop_bits": 1,
+      "parity": "none",
+      "clock": "PCLK2",
+      "nominal_pclk_hz": 72000000,
+      "nominal_brr": 625,
+      "irq_number": 37
+    },
+    "startup_connections": {
+      "PWR_EN": "PA15",
+      "BKIN": "PB12; U10.2 input on U4.8 / R17.1 raw signal",
+      "precharge": "R44 annotated 1kohm across Q5 S-D",
+      "gate_capacitor": "C39 annotated 2.2uF across Q5 S-G",
+      "enable_pulldown": "R32 annotated 1kohm to AGND"
+    },
+    "hardware_tested": false,
+    "previous_connection_baseline_sha256": "b6218084595fb1d69c87b76ee7905b4eabf4b2be7decdb6643b5b480fa8aa43c",
+    "connection_comparison": "All exported component-pad network assignments unchanged versus b6218084; current PCB parsed directly.",
+    "firmware_relevant_components": {
+      "U1": {
+        "Symbol": "STM32F103C8T6",
+        "Device": "STM32F103C8T6",
+        "Designator": "U1",
+        "Comment": "STM32F103C8T6",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "主流增强型ARM Cortex-M3 MCU，具有64 KB Flash、72 MHz CPU、电机控制、USB和CAN",
+        "SupplierPart": "C8734",
+        "Manufacturer": "ST(意法半导体)",
+        "ManufacturerPart": "STM32F103C8T6",
+        "Supplier Footprint": "LQFP-48(7x7)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/STM32F103C8T6/9243.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "ModelId": "093be70396ff421eb2cdb946d5311efc0819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50",
+        "ModelTransform": "354.331,354.331,0,0,0,0,0,0,0",
+        "CPU Core": "ARM Cortex-M3",
+        "CPU Maximum Speed": "72MHz",
+        "Core Size": "32 Bit",
+        "Program Storage Size": "64KB",
+        "Program Memory Type": "FLASH",
+        "RAM Size": "20KB",
+        "EEPROM": "-",
+        "Number of I/O": "37",
+        "ADC (Bit)": "12bit",
+        "Oscillator Type": "内置",
+        "Voltage - Supply": "2V~3.6V",
+        "Operating Temperature": "-40℃~+85℃",
+        "Description": "CPU内核:ARM Cortex-M3;CPU最大主频:72MHz;CPU位数:32 Bit;"
+      },
+      "U3": {
+        "Symbol": "INA240A2PWR",
+        "Device": "INA240A2PWR",
+        "Designator": "U3",
+        "Comment": "INA240A2PWR",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "具有增强型PWM抑制功能的高侧和低侧双向零漂移电流感测放大器",
+        "SupplierPart": "C129949",
+        "Manufacturer": "TI(德州仪器)",
+        "ManufacturerPart": "INA240A2PWR",
+        "Supplier Footprint": "TSSOP-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.ti.com/cn/lit/gpn/ina240",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL",
+        "ModelId": "85577802f9634e7e85ffa2fd25a37b6f0819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL-2",
+        "ModelTransform": "118.11,251.968,0,0,0,0,0,0,0",
+        "Number of Channels": "单路",
+        "Vcm - Common Mode Voltage": "-4V~80V",
+        "Gain": "50V/V",
+        "Bandwidth": "400kHz",
+        "Ib - Input Bias Current": "90uA",
+        "Vos - Input Offset Voltage": "5uV",
+        "Operating Temperature": "-40℃~+125℃",
+        "Differential Voltage": "-80V~+80V",
+        "Maximum Power Supply Range (Vdd-Vss)": "-",
+        "Single Supply": "2.7V~5.5V",
+        "Dual Supply": "-",
+        "Quiescent Current": "1.8mA",
+        "Output Current": "-",
+        "Input Offset Voltage Drift(Vos TC)": "250nV/℃",
+        "Input Offset Current(Ios)": "-",
+        "Input Offset Current Drift (Ios TC)": "-",
+        "Slew Rate": "2V/us",
+        "Common Mode Rejection Ratio (CMRR)": "132dB",
+        "Noise density(eN)": "40nV/√Hz@1kHz",
+        "Description": "放大器数:单路;共模电压:-4V~80V;增益:50V/V;带宽:400kHz;"
+      },
+      "U4": {
+        "Symbol": "INA240A2PWR",
+        "Device": "INA240A2PWR",
+        "Designator": "U4",
+        "Comment": "INA240A2PWR",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "具有增强型PWM抑制功能的高侧和低侧双向零漂移电流感测放大器",
+        "Supplier Part": "C129949",
+        "Manufacturer": "TI(德州仪器)",
+        "Manufacturer Part": "INA240A2PWR",
+        "Supplier Footprint": "TSSOP-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.ti.com/cn/lit/gpn/ina240",
+        "Supplier": "LCSC",
+        "3D Model": "85577802f9634e7e85ffa2fd25a37b6f0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Transform": "118.11,251.968,0,0,0,0,0,0,0",
+        "Number of Channels": "单路",
+        "Vcm - Common Mode Voltage": "-4V~80V",
+        "Gain": "50V/V",
+        "Bandwidth": "400kHz",
+        "Ib - Input Bias Current": "90uA",
+        "Vos - Input Offset Voltage": "5uV",
+        "Operating Temperature": "-40℃~+125℃",
+        "Differential Voltage": "-80V~+80V",
+        "Maximum Power Supply Range (Vdd-Vss)": "-",
+        "Single Supply": "2.7V~5.5V",
+        "Dual Supply": "-",
+        "Quiescent Current": "1.8mA",
+        "Output Current": "-",
+        "Input Offset Voltage Drift(Vos TC)": "250nV/℃",
+        "Input Offset Current(Ios)": "-",
+        "Input Offset Current Drift (Ios TC)": "-",
+        "Slew Rate": "2V/us",
+        "Common Mode Rejection Ratio (CMRR)": "132dB",
+        "Noise density(eN)": "40nV/√Hz@1kHz",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL",
+        "ModelName": "TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL-2",
+        "Description": "放大器数:单路;共模电压:-4V~80V;增益:50V/V;带宽:400kHz;"
+      },
+      "U5": {
+        "Symbol": "U3216C",
+        "Device": "U3216C",
+        "Designator": "U5",
+        "Comment": "U3216C",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "大电流IO ±2.0/2.5A半桥驱动器",
+        "SupplierPart": "C20626023",
+        "Manufacturer": "UNI-SEMIC(宇力半导体)",
+        "ManufacturerPart": "U3216C",
+        "Supplier Footprint": "SOP-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/U3216C/22033552.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+        "ModelId": "a3315c1c78f949e6bb82c6eaca1c53c70819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "SOP-8_L5.0-W4.0-H1.8-LS6.2-P1.27",
+        "ModelTransform": "244.094,196.85,0,90,0,0,0,0,0",
+        "Driven Configuration": "半桥",
+        "Load Type": "MOSFET；IGBT",
+        "Number of Drivers": "2",
+        "Current - Output Low(IOL)": "2.5A",
+        "Current - Output High(IOH)": "2.5A",
+        "Voltage - Supply": "5V~20V",
+        "Rise Time": "20ns",
+        "Fall Time": "18ns",
+        "Propagation Delay tpLH": "320ns",
+        "Propagation Delay tpHL": "200ns",
+        "Features": "欠压保护(UVP)",
+        "Operating Temperature": "-40℃~+150℃",
+        "Input Logic Level - High": "-",
+        "Input Logic Level - Low": "-",
+        "Quiescent Current(Iq)": "100uA",
+        "Description": "驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;灌电流(IOL):2.5A;拉电流(IOH):2.5A;工作电压:5V~20V;上升时间(tr):20ns;下降时间(tf):18ns;"
+      },
+      "U6": {
+        "Symbol": "U3216C",
+        "Device": "U3216C",
+        "Designator": "U6",
+        "Comment": "U3216C",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "大电流IO ±2.0/2.5A半桥驱动器",
+        "SupplierPart": "C20626023",
+        "Manufacturer": "UNI-SEMIC(宇力半导体)",
+        "ManufacturerPart": "U3216C",
+        "Supplier Footprint": "SOP-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/U3216C/22033552.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+        "ModelId": "a3315c1c78f949e6bb82c6eaca1c53c70819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "SOP-8_L5.0-W4.0-H1.8-LS6.2-P1.27",
+        "ModelTransform": "244.094,196.85,0,90,0,0,0,0,0",
+        "Driven Configuration": "半桥",
+        "Load Type": "MOSFET；IGBT",
+        "Number of Drivers": "2",
+        "Current - Output Low(IOL)": "2.5A",
+        "Current - Output High(IOH)": "2.5A",
+        "Voltage - Supply": "5V~20V",
+        "Rise Time": "20ns",
+        "Fall Time": "18ns",
+        "Propagation Delay tpLH": "320ns",
+        "Propagation Delay tpHL": "200ns",
+        "Features": "欠压保护(UVP)",
+        "Operating Temperature": "-40℃~+150℃",
+        "Input Logic Level - High": "-",
+        "Input Logic Level - Low": "-",
+        "Quiescent Current(Iq)": "100uA",
+        "Description": "驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;灌电流(IOL):2.5A;拉电流(IOH):2.5A;工作电压:5V~20V;上升时间(tr):20ns;下降时间(tf):18ns;"
+      },
+      "U10": {
+        "Symbol": "LM393LVDR",
+        "Device": "LM393LVDR",
+        "Multi-Part Group": null,
+        "Relevance": "[]",
+        "Designator": "U10",
+        "Comment": "LM393LVDR",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "双路和四路低压、轨到轨比较器",
+        "SupplierPart": "C2866330",
+        "Manufacturer": "TI(德州仪器)",
+        "ManufacturerPart": "LM393LVDR",
+        "Supplier Footprint": "SOIC-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/lm339lv.pdf",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "ModelId": "e81d2f7d937b4a6ab1dca543ff5d56a40819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27",
+        "ModelTransform": "192.913,236.22,0,0,0,0,0,0,0",
+        "Number of Channels": "双路",
+        "Vos - Input Offset Voltage": "400uV",
+        "Ib - Input Bias Current": "5pA",
+        "Propagation Delay Time": "600ns",
+        "Input Hysteresis Voltage (Vhys)": "-",
+        "Common Mode Rejection Ratio(CMRR)": "65dB",
+        "Output Type": "开漏",
+        "Output Mode": "CMOS；LVDS；TTL",
+        "Rail to Rail": "轨到轨输入",
+        "Quiescent Current": "25uA",
+        "Operating Temperature": "-40℃~+125℃",
+        "Single Supply": "1.65V~5.5V",
+        "Input Offset Voltage Drift(Vos TC)": "1.5uV/℃",
+        "Input Offset Current(Ios)": "1pA",
+        "Features": "失效安全功能；ESD保护",
+        "Description": "比较器数:双路;输入失调电压(Vos):400uV;输入偏置电流(Ib):5pA;轨到轨:轨到轨输入;"
+      },
+      "U11": {
+        "Symbol": "TMP236A4DCKT",
+        "Device": "TMP236A4DCKT",
+        "Designator": "U11",
+        "Comment": "TMP236A2DCKR",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "Manufacturer Part": "TMP236A2DCKR",
+        "LCSC Part Name": "TMP236A4DCKT",
+        "SupplierPart": "C2878897",
+        "Manufacturer": "TI(德州仪器)",
+        "Supplier Footprint": "SC-70-5",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.ti.com/cn/lit/gpn/tmp235",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "SC-70-5_L2.0-W1.3-P0.65-LS2.1-BR",
+        "ModelId": "722cd094cbf94024931010e5fd938fc20819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "SC-70-5_L2.0-W1.3-P0.65-LS2.1-BR",
+        "ModelTransform": "82.677,78.74,0,0,0,0,0,0,0",
+        "Description": "具有 19.5mV/℃ 增益的 ±2.0℃ 模拟输出温度传感器 5-SC70 -10 to 125"
+      },
+      "R13": {
+        "Symbol": "FRM121WFR002TM",
+        "Device": "FRM121WFR002TM",
+        "Designator": "R13",
+        "Comment": "2mΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "采样电阻 2mΩ ±1% 1W",
+        "SupplierPart": "C46635910",
+        "Manufacturer": "FOJAN(富捷)",
+        "ManufacturerPart": "FRM121WFR002TM",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": null,
+        "Datasheet": "https://item.szlcsc.com/datasheet/FRM121WFR002TM/48791843.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R1206",
+        "ModelId": "89a1f13db2384da588040e0b3c55bf660819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R1206_L3.2-W1.6-H0.6",
+        "ModelTransform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Type": "合金电阻",
+        "Value": "2mΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "1W",
+        "Mounting Type": "贴片",
+        "Description": "电阻类型:合金电阻;阻值:2mΩ;精度:±1%;功率:1W;安装方式:贴片;"
+      },
+      "R14": {
+        "Symbol": "FRM121WFR002TM",
+        "Device": "FRM121WFR002TM",
+        "Designator": "R14",
+        "Comment": "2mΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "采样电阻 2mΩ ±1% 1W",
+        "SupplierPart": "C46635910",
+        "Manufacturer": "FOJAN(富捷)",
+        "ManufacturerPart": "FRM121WFR002TM",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": null,
+        "Datasheet": "https://item.szlcsc.com/datasheet/FRM121WFR002TM/48791843.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R1206",
+        "ModelId": "89a1f13db2384da588040e0b3c55bf660819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R1206_L3.2-W1.6-H0.6",
+        "ModelTransform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Type": "合金电阻",
+        "Value": "2mΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "1W",
+        "Mounting Type": "贴片",
+        "Description": "电阻类型:合金电阻;阻值:2mΩ;精度:±1%;功率:1W;安装方式:贴片;"
+      },
+      "R18": {
+        "Symbol": "FRC0805F2802TS",
+        "Device": "FRC0805F2802TS",
+        "Designator": "R18",
+        "Comment": "28kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "28kΩ ±1% 125mW 厚膜电阻",
+        "SupplierPart": "C2930191",
+        "Manufacturer": "FOJAN(富捷)",
+        "ManufacturerPart": "FRC0805F2802TS",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/FRC0805F2802TS/3267124.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelId": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "ModelTransform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "28kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:28kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R19": {
+        "Symbol": "RC0805FR-072KL",
+        "Device": "RC0805FR-072KL",
+        "Designator": "R19",
+        "LCSC Part Name": "厚膜电阻 2kΩ ±1% 125mW",
+        "Supplier Part": "C114572",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "RC0805FR-072KL",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/RC0805FR-072KL/115816.html",
+        "Supplier": "LCSC",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "2kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Comment": "2kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "Description": "电阻类型:厚膜电阻;阻值:2kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R20": {
+        "Symbol": "FRC0805F2802TS",
+        "Device": "FRC0805F2802TS",
+        "Designator": "R20",
+        "Comment": "28kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "28kΩ ±1% 125mW 厚膜电阻",
+        "Supplier Part": "C2930191",
+        "Manufacturer": "FOJAN(富捷)",
+        "Manufacturer Part": "FRC0805F2802TS",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/FRC0805F2802TS/3267124.html",
+        "Supplier": "LCSC",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "28kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "Description": "电阻类型:厚膜电阻;阻值:28kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R21": {
+        "Symbol": "RC0805FR-072KL",
+        "Device": "RC0805FR-072KL",
+        "Designator": "R21",
+        "LCSC Part Name": "厚膜电阻 2kΩ ±1% 125mW",
+        "Supplier Part": "C114572",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "RC0805FR-072KL",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/RC0805FR-072KL/115816.html",
+        "Supplier": "LCSC",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "2kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Comment": "2kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "Description": "电阻类型:厚膜电阻;阻值:2kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R38": {
+        "Symbol": "FRC0805F1002TS",
+        "Device": "FRC0805F1002TS",
+        "Designator": "R38",
+        "LCSC Part Name": "10kΩ ±1% 125mW 厚膜电阻",
+        "Supplier Part": "C2907219",
+        "Manufacturer": "FOJAN(富捷)",
+        "Manufacturer Part": "FRC0805F1002TS",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": null,
+        "Supplier": "LCSC",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Comment": "10kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R39": {
+        "Symbol": "0805W8F1602T5E",
+        "Device": "0805W8F1602T5E",
+        "Designator": "R39",
+        "Comment": "16kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "厚膜电阻 16kΩ ±1%",
+        "SupplierPart": "C17490",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "ManufacturerPart": "0805W8F1602T5E",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0805W8F1602T5E/18178.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelId": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "ModelTransform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "16kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:16kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "R44": {
+        "Symbol": "1206W4F1001T5E",
+        "Device": "1206W4F1001T5E_C4410",
+        "Designator": "R44",
+        "Comment": "1kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "1kΩ ±1% 250mW 厚膜电阻",
+        "SupplierPart": "C4410",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "ManufacturerPart": "1206W4F1001T5E",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/1206W4F1001T5E/4817.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R1206",
+        "ModelId": "89a1f13db2384da588040e0b3c55bf660819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R1206_L3.2-W1.6-H0.6",
+        "ModelTransform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Type": "厚膜电阻",
+        "Value": "1kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "250mW",
+        "Voltage-Supply(Max)": "200V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:250mW;工作电压:200V;温度系数:±100ppm/℃;"
+      },
+      "R32": {
+        "Symbol": "GR0805J10KT5G00",
+        "Device": "GR0805J10KT5G00",
+        "Designator": "R32",
+        "Comment": "1kΩ",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "Value": "1kΩ",
+        "Supplier Part": null,
+        "LCSC Part Name": "10K ±5%",
+        "Manufacturer": "GiantOhm(鼎声微电)",
+        "ManufacturerPart": "GR0805J10KT5G00",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/GR0805J10KT5G00/52210507.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "R0805",
+        "ModelId": "37a81e68749a4138bd2dfa6897b24b850819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "R0805_L2.0-W1.3-H0.6",
+        "ModelTransform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Tolerance": "±5%",
+        "Power(Watts)": "125mW",
+        "Voltage-Supply(Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±5%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "C39": {
+        "Symbol": "HHV0805R7225K101NSLJ",
+        "Device": "HHV0805R7225K101NSLJ",
+        "Designator": "C39",
+        "Comment": "2.2uF",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "2.2uF ±10% 100V",
+        "SupplierPart": "C22367838",
+        "Manufacturer": "Chinocera(华瓷)",
+        "ManufacturerPart": "HHV0805R7225K101NSLJ",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/HHV0805R7225K101NSLJ/23841143.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "C0805",
+        "ModelId": "1ba041120af144c991958decab20d2410819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "C0805_L2.0-W1.3-H1.3",
+        "ModelTransform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+        "Value": "2.2uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "100V",
+        "Temperature Coefficient": "X7R",
+        "Description": "容值:2.2uF;精度:±10%;额定电压:100V;温度系数:X7R;"
+      },
+      "L1": {
+        "Symbol": "XR1365-220M",
+        "Device": "XR1365-220M",
+        "Designator": "L1",
+        "Comment": "22uH",
+        "Reuse Block": null,
+        "Group ID": null,
+        "Channel ID": null,
+        "LCSC Part Name": "22uH ±20%",
+        "SupplierPart": "C41384053",
+        "Manufacturer": "XR(祥如)",
+        "ManufacturerPart": "XR1365-220M",
+        "Supplier Footprint": "SMD,13.5x12.6mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XR1365-220M/43174351.html",
+        "Supplier": "LCSC",
+        "AddInBom": "yes",
+        "ConvertToPcb": "yes",
+        "FootprintName": "IND-SMD_L13.5-W12.6_YSPI1335T-1R0M",
+        "ModelId": "8e6e8f9948014305a3033a53b6e90bdf0819f05c4eef4c71ace90d822a990e87",
+        "ModelName": "IND-SMD_L13.5-W12.6_YSPI1335T-1R0M",
+        "ModelTransform": "529.5265,504.3297,0,0,0,0,0,0,0",
+        "Value": "22uH",
+        "Tolerance": "±20%",
+        "Current Rating": "10A",
+        "Current - Saturation(Isat)": "12A",
+        "DC Resistance(DCR)": "42mΩ",
+        "Type": "-",
+        "Ratings": "-",
+        "Description": "电感值:22uH;精度:±20%;额定电流:10A;饱和电流(Isat):12A;类型:-;"
+      }
+    }
+  },
+  "assembled_configuration": {
+    "basis": "User reports R18/R20 replaced by 27kohm 1%; R19/R21 assumed unchanged from exported 2kohm; not measured",
+    "voltage_dividers": {
+      "vin": {
+        "top_resistor": "R18",
+        "top_ohm": 27000,
+        "low_resistor": "R19",
+        "low_ohm": 2000,
+        "ratio": 14.5
+      },
+      "vout": {
+        "top_resistor": "R20",
+        "top_ohm": 27000,
+        "low_resistor": "R21",
+        "low_ohm": 2000,
+        "ratio": 14.5
+      }
+    },
+    "nv_schema": 2,
+    "old_nv_records_loaded": false,
+    "firmware_shunt_uohm": 2000,
+    "user_reported_0p2ohm_shunts_require_replacement_before_power_tests": false,
+    "shunt_installation_basis": "User reports replacement with the correct shunt resistors completed; not independently measured",
+    "oled": {
+      "width": 128,
+      "height": 64,
+      "page_switch": "KEY1 held for 1500ms; RAM only",
+      "layout_confirmed_by_user_on_board": true,
+      "controller_identity_independently_confirmed": false,
+      "power_metrics_scope": "Main power path only; auxiliary and upstream losses excluded",
+      "efficiency_min_pin_mw": 5000
+    }
+  },
+  "startup_hardware_basis": {
+    "source": "Reviewed SCH/PCB export Altium_数字电源_2026-10-16.zip, SHA256 21b721f059cf9b2e85a3a45c82df1e31a9ead650ede74073d9d2bbba3b0b9245",
+    "bkin": "U10.2 to raw input amplifier U4.8 / R17.1",
+    "C39": "exported 2.2uF S-G",
+    "Q5_precharge_resistor": "R44 exported 1kohm S-D; actual power rating to be selected",
+    "R32": "exported schematic annotation 1kohm; assembled value not measured",
+    "PWR_EN": "PA15",
+    "software_inrush_limiting": false,
+    "passive_precharge_required": true
+  },
+  "hardware_tested": false,
+  "hardware_peak_limit_verified": false,
+  "source_sha256": {
+    "App\\Inc\\app.h": "729ab56f8b4056299d2bd14feda0172344079198c48a1acf86cb2cab184ed3f2",
+    "App\\Inc\\console.h": "0bdee1c9db67b63f54c2aaacb17e32abb5bbb5f40bf12cda4c883c50a3821fe0",
+    "App\\Inc\\fast_div.h": "8a16b4f71183db9bc22bd71ac5b7898a53b9aadc03287dfdabcf9ebb1a682375",
+    "App\\Inc\\keys.h": "4c235585fd347360613c201179c17fdb2eb2f9bfa0655195d091d6b013adeccc",
+    "App\\Inc\\measurement.h": "7ddb21d3b2c99a752ed6170ea17f0db93b5673e83cf62b36ccb78734929c4d28",
+    "App\\Inc\\nv.h": "74637103cd79135b3c980dc27ffd5762c9ada638ffcd2da798f00f0f003e3def",
+    "App\\Inc\\oled.h": "bda8861f351984b95b888db34eba82ed6dda5cc99d26eaf52319863787869c97",
+    "App\\Inc\\power.h": "3a184d4d0f65d6d7aaf12a77ef6e93f2b1306b955863e41b5d676a9cfbf73ddf",
+    "App\\Inc\\protocol.h": "fa789730d3c6cc02d958b0138d434f2b4b3e344d96d20bfd1dbc7980aa9d1fdc",
+    "App\\Inc\\psu.h": "d65fcfde492815ec4e845f9f3d670f76d33085c12f43cca63126293196bd0665",
+    "App\\Inc\\psu_config.h": "6a8c748e2f1f4423486bb3d7d512667e3928c7bb5b9e3908d1541e10cf9f4c47",
+    "App\\Inc\\psu_types.h": "c2f6e72d94e4662b7b0e771f5e98ea7518c856a36517fc1162535895a4f88c1c",
+    "App\\Inc\\ripple_table.h": "ea33026eb66752971e016d5d9fe54879eb7bac424ee094b9c0ccbf35400ff971",
+    "App\\Src\\app.c": "e97f1658514f37c314ab7844f54605128f7fabe7632ccabf7ee52cac8b1a0a6b",
+    "App\\Src\\console.c": "41c2d173af5fa5029c62233b9bc2b4841e42e4b27d597c0c146a7f34c5dd2fe9",
+    "App\\Src\\keys.c": "cf0900c419f2c68f10a580e1c45b7ca65cd5486b3b5eb2a035ad0a1783a053c6",
+    "App\\Src\\measurement.c": "367b2eaea76d219ec0ca0954c939846341fd29b58574b4b818367254f0ffe91f",
+    "App\\Src\\nv.c": "25c6a99b777e356f014d61e556319d228411436d8b53d98df458bb11a8138bf7",
+    "App\\Src\\oled.c": "450214735a246dcba34564e6a3feb3018991e83c470e925d2122a1621c4ecd1e",
+    "App\\Src\\power.c": "5e45d54f9e12a93eb7209dd9a11dca991b7442d8e0d83c37a18ddf8864e8d5c9",
+    "App\\Src\\protocol.c": "a56c7e49df1d1463019b2c557b85b420b4c78872c6ab6998d78e9fe34f58cdd2",
+    "App\\Src\\psu.c": "5635e05575a3f3f9d0c1ce6ffc459aea1a1a775da3c5e3c4a8ce7008dcc7eed0",
+    "App\\Src\\pwm.c": "812c5774e67f2b302a2514f3059a25f222d93f6de8653fb7e2fec7ba369b6b56",
+    "App\\Src\\store.c": "7173774aaaa14c0ba0ebc25cb4267373e70eaceab7dd66ac87c0d5ae9a0175b3",
+    "Core\\Inc\\board.h": "011f36d24f923e1e86912912fd3165520327c8dbec32e42d7baa5b0e6e04c929",
+    "Core\\Inc\\stm32f1xx_hal_conf.h": "e12ff90941002c0ccf4586836df702430a84f759daa290e82c421dd4bcba7d44",
+    "Core\\Src\\board.c": "5d461eaf095ba493cb0e2acc7591acce0327f30984d760926ad3fbb249e23a18",
+    "Core\\Src\\main.c": "4f1c79f6d215868a17beeb969fae86b53dc217a9dee2077953b23cf68d21c7ff",
+    "Core\\Src\\runtime.c": "3790fe867b58c35a78c20c6ef08ae44df4325ea0cb2a90edb423d887cef17652",
+    "Core\\Src\\system_stm32f1xx.c": "9525f8d20d02e1eef6e5ca676b18a1788bcac01d7b815f3cc28fd9a46b8b1749",
+    "startup\\gcc\\startup_stm32f103c8tx.s": "4e8bf5612f84ca4f445d1f8a650f4bd6c120afb003ca902fa1e539d255c8868b",
+    "startup\\keil\\startup_stm32f103xb.s": "15af4896c63ff0452d3199c6e0cbdfe8f252a1a5099103fdbebbb94fbebd645f",
+    "startup\\STM32F103C8.ld": "e8b96698f6ba2cbfcd0bc02617cdf8c18e99f0fcb0d6624168784dd8e925df65",
+    "MDK-ARM\\DigitalPower.uvprojx": "154ff73c5bdd88a2dc9b13dc68ecd9a5244cda4d517a2675e03e9bfe9549a05a",
+    "MDK-ARM\\STM32F103C8.sct": "3d585680690b55de82b187410840c9317579ff63be9f96e7b5970bace13674f1",
+    "Drivers\\CMSIS\\Device\\stm32f103xb.h": "4ae97086aa33c2b7dd5f5e28485ad1ae0249c9efcf497e199d27387c2d84847d",
+    "Drivers\\CMSIS\\Device\\stm32f1xx.h": "4e98abcd1d9ffe556a949db63d1e60867767f16ea12a8e1f7be4058252aa3c2a",
+    "Drivers\\CMSIS\\Device\\system_stm32f1xx.h": "a2ca3e70b57501bb4ec8ec5dfa429f47b10b0d305de2f153234f3f7bcb7f6957",
+    "Drivers\\CMSIS\\Include\\cmsis_armcc.h": "57b8d88cd03152f60bf74de0149ec979ae20210d86ab06e837aa69c66f27d615",
+    "Drivers\\CMSIS\\Include\\cmsis_armclang.h": "da29dbad3cf27f6c86437af6bd0b302e105210742ad7a602bea51b104f1661c9",
+    "Drivers\\CMSIS\\Include\\cmsis_compiler.h": "cd3cbd1c771a5252827a14c75a12e7ed975f76b9fc1577d53a74ba0e7c1af6c3",
+    "Drivers\\CMSIS\\Include\\cmsis_gcc.h": "8c16d51f7884a9fc07c5cbe6f2bcd24e5e092ddc519f71d36740c2d2e2ff6a27",
+    "Drivers\\CMSIS\\Include\\cmsis_iccarm.h": "a600765888c69ee60cd2d01d77356902d4ae5fa98aa7e1d73703663c96b7f87a",
+    "Drivers\\CMSIS\\Include\\cmsis_version.h": "280b9fc8739aefa878d47e68d7adbd4908a15f98ec193cdba1a4b514133f5c34",
+    "Drivers\\CMSIS\\Include\\core_armv8mbl.h": "220d90f3f99126e656c31c32f099ff766b32cf487f7dd77388e4c9a78e1898c8",
+    "Drivers\\CMSIS\\Include\\core_armv8mml.h": "825a8799d71f3fa29690b1597dfc2dfb660b103d44e20b8185f26b4f3b4ffdf0",
+    "Drivers\\CMSIS\\Include\\core_cm0.h": "1beaa04c859225f75142d055e9c5dacfc9ac1d88c82934177f745b9c5f3f4094",
+    "Drivers\\CMSIS\\Include\\core_cm0plus.h": "c953256e1c1b1cd6accbbfca5d47c09a9b0534f3147b125e17e59c0ae6c30ed7",
+    "Drivers\\CMSIS\\Include\\core_cm1.h": "460281028a261740cd5ec86840bed01c480d70ba5b54a0f9938d4cefadfd486b",
+    "Drivers\\CMSIS\\Include\\core_cm23.h": "6303efec943ca0f9eccdab8fc39200d6f95dc943d4051198e0d49f24395028a5",
+    "Drivers\\CMSIS\\Include\\core_cm3.h": "368296087a925cf78133d27e0854d748605441915e0f4fece93f2f97eea68adb",
+    "Drivers\\CMSIS\\Include\\core_cm33.h": "7f1b6a76b119e1e1680f756da897929f63d98133442c5115678af60adf20f1a8",
+    "Drivers\\CMSIS\\Include\\core_cm4.h": "738dff259c25e68ed2529baf425315d8dae1af5dac6c11b66bfdef82e78e86c9",
+    "Drivers\\CMSIS\\Include\\core_cm7.h": "6b75e3bef1eb81e0d3e2c311ad26fcdbac4cde2cd3462a62b81a23f6aec0e55f",
+    "Drivers\\CMSIS\\Include\\core_sc000.h": "d1528d13fbf91da620ef977e99802d83ded093c0521c04cad128da23e3001524",
+    "Drivers\\CMSIS\\Include\\core_sc300.h": "fa514ea0cf5327b0523c2bdfebfb76fd2e69f972e5f60fbfb94ade56b31c722b",
+    "Drivers\\CMSIS\\Include\\mpu_armv7.h": "b0b6da4ec744b5f547a94e60e24b0a6ff6bb7307d3f81a83d0b7c3a64dc29326",
+    "Drivers\\CMSIS\\Include\\mpu_armv8.h": "8280a1d4d3d25f60cdc05b84718cf504f02b7265fc3b7c5790cb29cd7dcf116c",
+    "Drivers\\CMSIS\\Include\\tz_context.h": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal.h": "40c630c9c0e6ee3dd608daa808e22e1fab936e01bf5767a2048f4fe27bce5a6f",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_adc.h": "bac1e0b47980cc1b2fc1244b4d18ab132c187e71168b54bd18faeb168243e52c",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_adc_ex.h": "bc446e63e58e2de3b79ae77959bfedf0e84c8e4ff158e1ae47a03ee9fc5f5404",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_cortex.h": "8f621376caffbcc480a7c93b65d249e2feee6e478ae1bb64bb7ebfbda3051885",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_def.h": "b0caaa189d32c8aa8a9cb88411871abaa6120ea66a93685b1509250c4b8e7680",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_dma.h": "16710bccc9be93d82afa0212b4609265f4641d940fad1da4750b36a9d540408d",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_dma_ex.h": "75b6f570a6eda2e03adc2c3131447e6d16192485a492684ccd70e32588cc3a8c",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_exti.h": "3071d43bb755a61a7d48ac00ced0e10f28a36a00d7586bf37219e3dad4eb786d",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_flash.h": "36b8613df3b701c8dfdf94d5b5925d51e4eeeb61e5e3926728ab2ef09293abb3",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_flash_ex.h": "09558fa0f50dbabe97e5dcda1957548d83467684ef21a303c64482bff878bc4f",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_gpio.h": "39735cfb801cb5217b953e6f120a8975389a80556201bb9b932136518feb869a",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_gpio_ex.h": "c65979637de194e89ebc8f4bd51e60fb0574bdefd75c7e209c7c80ff3f147e3c",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_pwr.h": "7bbb2d81c1015a527f24b9465eadaa7df21d2f7e9664372c78f1eda08d46edad",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_rcc.h": "d81b4245197b3f2de833f26eb7ce052d9ee2061c65ef5183135f28cfc7f1d2f1",
+    "Drivers\\HAL\\Inc\\stm32f1xx_hal_rcc_ex.h": "1e17da03e6b159719f5a4e25602c3b7750fbaedb0cdd169f19b54b61a5039c67",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_adc.h": "96ecfaf442d9b0f0ab3852fcbbc3c4449f7d4d4ee2e7df9261c99ebb43436a32",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_bus.h": "1097dd92ee85e7764d841183a643b82cc60b135d42d8dcf6f6c2bd4cff43fdf9",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_cortex.h": "ed63f81d76804cf27f84422e0b57a2cbf947bdb790444fac6a61e5185d7e1d1b",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_dma.h": "dcc5807d651839de8b5d222ce5d105238ec6bc2a87c71c6ccdda8fa6e7af52a4",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_exti.h": "8fd15cdf9e125b598ef015b0c0b14a92d7ee716576bc276e6bccf5be05e3f9b4",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_gpio.h": "293ad529bcc252251cdd9f210b8bb8ad21aa7c38c85980b390018fbee6db949a",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_pwr.h": "6b39ac1361b0d93e8a11e5ca1c541de7123e192aa176586d315d0a77e9e864d2",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_rcc.h": "61dda27754804c5c3aa987128021d684b1c50665717d133bff8bcfaf48726eec",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_system.h": "a73534335766d0e953ab560e80800322bc0039f5d376d693cc8a9e16065848c7",
+    "Drivers\\HAL\\Inc\\stm32f1xx_ll_utils.h": "6ee286025bffd5a8ac13910e09166088fba727860900fd02fee55c5ef93a5850",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal.c": "1037ea57240d841da2f5176394aaeb65e2c96196d861e5c5673566e981d602c6",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_adc.c": "f04b87ea63d3a98deb2b9993be61a579d6f0784a2237aa40dc89af5982a0e23a",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_adc_ex.c": "0f81d2c0a3abb38b4f916493059139add5406ec88fa113c347209fc9a47497a8",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_cortex.c": "66217041071f7eb16d3a7fec29391f044ef916cb0bb27718d03e2e603b2f9ddb",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_dma.c": "df0a62b4995d347d10cf634fc56aa40afc314593db705f009a68121549a24057",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_flash.c": "948f77613783c5b2fcefab3bf41c9b5bf48cbe218bf1f7db174bef10fae9c2ad",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_flash_ex.c": "9bcd84f191d1999cbdd4969d09287549c62d7259d0f54bd48d917aca707478e5",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_gpio.c": "2bb5cbe4e541a74f489105b113d98bfc905e06ee6ad2571669139984311f7671",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_gpio_ex.c": "18826c2cc85cf198f344fb58a6089d82f9bf9ce4b31fd3267c0402d11f0c94e1",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_pwr.c": "aca875b2432d7ae2da74e1feb66579a3f844df770375f4324d5950f2bfab0637",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_rcc.c": "6bff727824eab2ec6edb17a860c374778881a1ccbb70913d2e9197c2e026524e",
+    "Drivers\\HAL\\Src\\stm32f1xx_hal_rcc_ex.c": "2faa99e603842388910c9dbf265875b805a5b4fe1b489e1efd28021605b480eb",
+    "tests\\test_arm_runtime.py": "32b1a8b5c14f43fe5927521a9b9eb2fffc3f0359c6d5014f621fdd5128731e1d",
+    "tests\\test_bench_runtime.py": "7aa8e74f2c07c0d2b3120edf09005efe59dfc9adde4ab0d2840e10e83b05a241",
+    "tests\\test_fast_math.c": "44a794442d6632deb35a6500b4ed746566467fe19cd98e9d00a49a4850d61778",
+    "tests\\test_highpower_bench_runtime.py": "05bac8215bc33dc7f68aa21381ac9a804a3d40f12d48cdf87c13f72e736f7392",
+    "tests\\test_logic.c": "1f100fe4b73696c3d3c1455b331c90d05b707ed91935ad77ed36fbcfd2e74870",
+    "tests\\test_maxpower.c": "c9e67059a66e0b89a4664b746b48d1ea1b0b90441774297dc0fc888686d84563",
+    "tests\\test_pd_runtime.py": "18073309d48a1d92ba5339a9308b96d5a8f8aaf0209f03eb9fe67bb6b9712348",
+    "tests\\test_startup.c": "8bd609a3cfb18dfc867eee9f4b2cedffbc60a1e0e8b0267bbf94a193245216d9",
+    "tools\\build.py": "cf6b225fd3c442b5ad8f1af9e9b3aa55cc11c0baef6679905c926a9d1bb90f29",
+    "tools\\generate_ripple_table.py": "dd3e10b493e6d565a11610273488616566e90f106bb05773b79d1935342debf2",
+    "tools\\make_keil_project.py": "fbbd95811d49d91fd3a705c2211564400d2d9ad9d2e1d52ea4472f5cd9935059",
+    "tools\\package_release.py": "b8af6444598b6997a7bf329332d7049c653a943da81725836d8291e9706f54dd",
+    "tools\\power_report.py": "3a05b737d1764909c9845b37366d0f4624c0e0a0628d8bc5e22e531c1e4d53cb",
+    "tools\\test_arm_runtime.cmd": "2609e9a74701eaa9541b4fd8b29e87ec00dabe5e1ad13efe012d3088e549eca4",
+    "tools\\test_maxpower.cmd": "2f0da4c5c996cc346d74c3c2b7fcf6de096a184b70aa49ca99159bd6cc9b08a6",
+    "tools\\test_native.cmd": "3c0f3442dea6f619aab1a7d8e631cf32f2f6ad1e8631c92c71ed4b7cee01a6cc",
+    "tools\\test_startup.cmd": "9b91655b8ad9bef73cf6b059171f96cff869e30d3975e75ad1ea7d41aef91549",
+    "tools\\vendor_setup.py": "a9cbc0e0b8bec908c8f17c3a5c37517f00121c6c75b8d6dae574b416ac4dc9f4",
+    "tools\\verify_outputs.py": "0b29bbc911e4bbc446c8cbea1b457bb7079f907753f228215f402a6c8cfc5308",
+    "tests/requirements-arm.txt": "ce5d9382edbf8ec68df5b5c0e65f49a19a5f5e888123d6be3df2a44d572108d8"
+  }
+}

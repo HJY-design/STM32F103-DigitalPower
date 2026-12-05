@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-30",
+  "purpose": "Optional gateway file-validation preflight for the new BringUp image; not a target flash",
+  "gateway": "192.0.2.10",
+  "ssh_reachable": false,
+  "result": "SSH banner exchange timed out; dry-run not performed",
+  "firmware_uploaded": false,
+  "target_flashed": false,
+  "bringup_hex_sha256": "6b5f0732b100090e942dcf5587692976ea60fdb4fd224042631c5b6c54566caf"
+}

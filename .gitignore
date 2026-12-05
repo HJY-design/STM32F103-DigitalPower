@@ -1,0 +1,14 @@
+Firmware/Build/
+**/__pycache__/
+*.pyc
+*.o
+*.obj
+*.uvguix.*
+*.uvoptx
+tmp/
+output/
+**/__Previews/
+Hardware/**/History/
+*.SchDocPreview
+*.SchDocStructure
+*.PcbDocPreview

@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-30",
+  "target": "BenchControl",
+  "software_checks": {
+    "keil": {
+      "checks": 34,
+      "failures": 0,
+      "hex_sha256": "0c1b772b44f8d853f697fd9ebe2c6bf89c46c7313ce61a0951ebb7887a2e0fd9"
+    },
+    "gcc": {
+      "checks": 34,
+      "failures": 0,
+      "hex_sha256": "e914f7cf17dcb79200bb894aa1b7e22e9c508b06190bbe3bde4b1b5865add6f1"
+    }
+  },
+  "flashed_image": {
+    "target": "BenchControl",
+    "hex_sha256": "0c1b772b44f8d853f697fd9ebe2c6bf89c46c7313ce61a0951ebb7887a2e0fd9",
+    "verified": true,
+    "exit_code": 0,
+    "main_pwm_compiled_disabled": false,
+    "boot_output_off": true,
+    "input_qualification": "real ADC instead of physical PG",
+    "default_mv": 2000,
+    "default_ma": 100,
+    "auto_off_ms": 5000
+  },
+  "input_only_hardware": {
+    "auto_off_observed": true,
+    "vin_pwr_before_mv": 18803,
+    "vin_pwr_active_range_mv": [
+      20270,
+      20409
+    ],
+    "pwm_max_cycles": 0,
+    "faults": 0,
+    "basis": "input_only.txt/json serial log"
+  },
+  "main_pwm_hardware": {
+    "steady_2V_regulation_passed": false,
+    "root_cause_confirmed": false,
+    "observed_faults": [
+      "0x100 timing on first image",
+      "0x1 BKIN on subsequent captures",
+      "0x11 BKIN plus software OCP on one capture"
+    ],
+    "r37_waveform": {
+      "measurement_point_confirmed_by_user": "R37",
+      "scope_high_level_v": 3.36,
+      "scope_low_level_v": 0.08,
+      "scope_negative_pulse_ms": 61.14,
+      "interpretation": "BKIN asserted; does not by itself prove real overcurrent or identify a failed component"
+    },
+    "r38_static_threshold_v_user_measured": 2.08,
+    "r17_current_waveform": "Requested and final bounded capture performed; image/values still pending",
+    "last_host_log": "output_2v_r17_final.txt",
+    "last_recorded_state": "FAULT, output and input requested OFF; BKIN fault latched"
+  },
+  "heartbeat_read_order_fix": {
+    "compiled_fault_injection_before": "34 checks, 1 failure on heartbeat preemption case",
+    "after": {
+      "keil": 0,
+      "gcc": 0
+    },
+    "physical_first_timing_fault_attribution_confirmed": false
+  },
+  "proof_boundary": "Software/register-model checks and bounded hardware observations only; main converter regulation, load capability and thermal performance not established"
+}

@@ -1,0 +1,23 @@
+{
+  "application_sources": 15,
+  "analyzer_error_count": 0,
+  "warning_count": 40,
+  "only_vendor_callback_macro_warnings": true,
+  "source_sha256": {
+    "Core\\Src\\board.c": "3129e9297146c0e1702903829612e8ad22509d2fd913638d681b9acc24c5d688",
+    "Core\\Src\\main.c": "4f1c79f6d215868a17beeb969fae86b53dc217a9dee2077953b23cf68d21c7ff",
+    "Core\\Src\\runtime.c": "3790fe867b58c35a78c20c6ef08ae44df4325ea0cb2a90edb423d887cef17652",
+    "Core\\Src\\system_stm32f1xx.c": "9525f8d20d02e1eef6e5ca676b18a1788bcac01d7b815f3cc28fd9a46b8b1749",
+    "App\\Src\\app.c": "8c6700eb5c7beb666a011693c0e2fc6ece91e21e9ea0f612f4d7a89b3c5c4969",
+    "App\\Src\\console.c": "b42e6682cb9ae7ec7d3233ed2b0102ac4b95efc26e2fa00f6f1bd19656f2bf77",
+    "App\\Src\\keys.c": "a2295dfabd7cdd2111a74a20869b1d348bf74d6d253f0423cb47475dc0554e8c",
+    "App\\Src\\measurement.c": "c6d44732d1430a61ec66928cb015a8bd5061c998e352070cfcf0e058b88f4a77",
+    "App\\Src\\nv.c": "25c6a99b777e356f014d61e556319d228411436d8b53d98df458bb11a8138bf7",
+    "App\\Src\\oled.c": "77dc88236879c30b1d95818303883f5dc18ac66b38ee050c605b519819e9776f",
+    "App\\Src\\power.c": "74e7f7bee75c64976bb7ff737eb57656f291f914b9895bc244b0a7cc782c84a7",
+    "App\\Src\\protocol.c": "a56c7e49df1d1463019b2c557b85b420b4c78872c6ab6998d78e9fe34f58cdd2",
+    "App\\Src\\psu.c": "726b9065e1649faa03025381b81319f744ebe56ae10a977f87074e7cf303d57a",
+    "App\\Src\\pwm.c": "ad80760a80324f0a99dcda71f0aa63e8985b6e6cb7dd4d0db5432e2777dae44e",
+    "App\\Src\\store.c": "7173774aaaa14c0ba0ebc25cb4267373e70eaceab7dd66ac87c0d5ae9a0175b3"
+  }
+}

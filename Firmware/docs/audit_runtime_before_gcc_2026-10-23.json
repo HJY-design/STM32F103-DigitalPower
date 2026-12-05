@@ -1,0 +1,705 @@
+{
+  "engine": "Unicorn Cortex-M3",
+  "toolchain": "gcc",
+  "electrically_verified": false,
+  "results": [
+    {
+      "profile": "BringUp",
+      "case": "control_counter_rollover",
+      "passed": true,
+      "before_ms": 4294967295,
+      "observed_ms": 0,
+      "expected_ms": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "millisecond_uint32_wrap",
+      "passed": true,
+      "observed_ms": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "foreground_control_stall_9",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "foreground_control_stall_10",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "foreground_control_stall_100",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "foreground_control_stall_4294967292",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "linked_gpio_uart_mapping",
+      "passed": true,
+      "usart1_brr": 625,
+      "afio_mapr": "0x2000004",
+      "gpiob_crl": "0x8b000088",
+      "gpiob_crh": "0x33380077",
+      "instructions": 2114,
+      "stack_bytes": 184
+    },
+    {
+      "profile": "BringUp",
+      "case": "compiled_control_path",
+      "passed": true,
+      "fault": 0,
+      "instructions": 879,
+      "stack_bytes": 128,
+      "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+    },
+    {
+      "profile": "BringUp",
+      "case": "serial_error_mid_poll_None",
+      "passed": true,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": null
+    },
+    {
+      "profile": "BringUp",
+      "case": "serial_error_mid_poll_3",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 3
+    },
+    {
+      "profile": "BringUp",
+      "case": "serial_error_mid_poll_9",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 9
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_0",
+      "passed": true,
+      "requested_fault": 0,
+      "fault": 0
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_1",
+      "passed": true,
+      "requested_fault": 1,
+      "fault": 1
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_2",
+      "passed": true,
+      "requested_fault": 2,
+      "fault": 2
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_64",
+      "passed": true,
+      "requested_fault": 64,
+      "fault": 64
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_128",
+      "passed": true,
+      "requested_fault": 128,
+      "fault": 128
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_256",
+      "passed": true,
+      "requested_fault": 256,
+      "fault": 256
+    },
+    {
+      "profile": "BringUp",
+      "case": "emergency_stop_512",
+      "passed": true,
+      "requested_fault": 512,
+      "fault": 512
+    },
+    {
+      "profile": "BringUp",
+      "case": "normal_stop_then_restart",
+      "passed": true,
+      "moe": false,
+      "enabled_channels": 85
+    },
+    {
+      "profile": "BringUp",
+      "case": "foreground_status_stack",
+      "passed": true,
+      "instructions": 20495,
+      "stack_bytes": 1336,
+      "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+    },
+    {
+      "profile": "Control",
+      "case": "control_counter_rollover",
+      "passed": true,
+      "before_ms": 4294967295,
+      "observed_ms": 0,
+      "expected_ms": 0
+    },
+    {
+      "profile": "Control",
+      "case": "millisecond_uint32_wrap",
+      "passed": true,
+      "observed_ms": 0
+    },
+    {
+      "profile": "Control",
+      "case": "foreground_control_stall_9",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "foreground_control_stall_10",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "foreground_control_stall_100",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "foreground_control_stall_4294967292",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "pg_loss_during_pwm_start",
+      "passed": false,
+      "enabled_outputs_with_pg_invalid": true,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "linked_gpio_uart_mapping",
+      "passed": true,
+      "usart1_brr": 625,
+      "afio_mapr": "0x2000004",
+      "gpiob_crl": "0x8b000088",
+      "gpiob_crh": "0x33380077",
+      "instructions": 2114,
+      "stack_bytes": 184
+    },
+    {
+      "profile": "Control",
+      "case": "compiled_control_path",
+      "passed": true,
+      "fault": 0,
+      "instructions": 1222,
+      "stack_bytes": 128,
+      "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+    },
+    {
+      "profile": "Control",
+      "case": "serial_error_mid_poll_None",
+      "passed": true,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": null
+    },
+    {
+      "profile": "Control",
+      "case": "serial_error_mid_poll_3",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 3
+    },
+    {
+      "profile": "Control",
+      "case": "serial_error_mid_poll_9",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 9
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_0",
+      "passed": true,
+      "requested_fault": 0,
+      "fault": 0
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_1",
+      "passed": true,
+      "requested_fault": 1,
+      "fault": 1
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_2",
+      "passed": true,
+      "requested_fault": 2,
+      "fault": 2
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_64",
+      "passed": true,
+      "requested_fault": 64,
+      "fault": 64
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_128",
+      "passed": true,
+      "requested_fault": 128,
+      "fault": 128
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_256",
+      "passed": true,
+      "requested_fault": 256,
+      "fault": 256
+    },
+    {
+      "profile": "Control",
+      "case": "emergency_stop_512",
+      "passed": true,
+      "requested_fault": 512,
+      "fault": 512
+    },
+    {
+      "profile": "Control",
+      "case": "nmi_during_output_enable_store",
+      "passed": false,
+      "moe": true,
+      "enabled_channels": 85,
+      "fault": 128
+    },
+    {
+      "profile": "Control",
+      "case": "normal_stop_then_restart",
+      "passed": true,
+      "moe": true,
+      "enabled_channels": 85
+    },
+    {
+      "profile": "Control",
+      "case": "foreground_status_stack",
+      "passed": true,
+      "instructions": 20462,
+      "stack_bytes": 1336,
+      "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+    },
+    {
+      "profile": "MaxPower",
+      "case": "control_counter_rollover",
+      "passed": false,
+      "before_ms": 1073741823,
+      "observed_ms": 0,
+      "expected_ms": 1073741824
+    },
+    {
+      "profile": "MaxPower",
+      "case": "millisecond_uint32_wrap",
+      "passed": true,
+      "observed_ms": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "foreground_control_stall_9",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "foreground_control_stall_10",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "foreground_control_stall_100",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "foreground_control_stall_4294967292",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "pg_loss_during_pwm_start",
+      "passed": false,
+      "enabled_outputs_with_pg_invalid": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "linked_gpio_uart_mapping",
+      "passed": true,
+      "usart1_brr": 625,
+      "afio_mapr": "0x2000004",
+      "gpiob_crl": "0x8b000088",
+      "gpiob_crh": "0x33380077",
+      "instructions": 2212,
+      "stack_bytes": 184
+    },
+    {
+      "profile": "MaxPower",
+      "case": "compiled_control_path",
+      "passed": true,
+      "fault": 0,
+      "instructions": 3991,
+      "stack_bytes": 376,
+      "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+    },
+    {
+      "profile": "MaxPower",
+      "case": "serial_error_mid_poll_None",
+      "passed": true,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": null
+    },
+    {
+      "profile": "MaxPower",
+      "case": "serial_error_mid_poll_3",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 3
+    },
+    {
+      "profile": "MaxPower",
+      "case": "serial_error_mid_poll_9",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 9
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_0",
+      "passed": true,
+      "requested_fault": 0,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_1",
+      "passed": true,
+      "requested_fault": 1,
+      "fault": 1
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_2",
+      "passed": true,
+      "requested_fault": 2,
+      "fault": 2
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_64",
+      "passed": true,
+      "requested_fault": 64,
+      "fault": 64
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_128",
+      "passed": true,
+      "requested_fault": 128,
+      "fault": 128
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_256",
+      "passed": true,
+      "requested_fault": 256,
+      "fault": 256
+    },
+    {
+      "profile": "MaxPower",
+      "case": "emergency_stop_512",
+      "passed": true,
+      "requested_fault": 512,
+      "fault": 512
+    },
+    {
+      "profile": "MaxPower",
+      "case": "nmi_during_output_enable_store",
+      "passed": false,
+      "moe": true,
+      "enabled_channels": 85,
+      "fault": 128
+    },
+    {
+      "profile": "MaxPower",
+      "case": "normal_stop_then_restart",
+      "passed": true,
+      "moe": true,
+      "enabled_channels": 85
+    },
+    {
+      "profile": "MaxPower",
+      "case": "foreground_status_stack",
+      "passed": true,
+      "instructions": 26262,
+      "stack_bytes": 1336,
+      "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "control_counter_rollover",
+      "passed": false,
+      "before_ms": 1073741823,
+      "observed_ms": 0,
+      "expected_ms": 1073741824
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "millisecond_uint32_wrap",
+      "passed": true,
+      "observed_ms": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "foreground_control_stall_9",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "foreground_control_stall_10",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "foreground_control_stall_100",
+      "passed": false,
+      "expired": true,
+      "moe": true,
+      "watchdog_fed": false,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "foreground_control_stall_4294967292",
+      "passed": true,
+      "expired": false,
+      "moe": true,
+      "watchdog_fed": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "pg_loss_during_pwm_start",
+      "passed": false,
+      "enabled_outputs_with_pg_invalid": true,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "linked_gpio_uart_mapping",
+      "passed": true,
+      "usart1_brr": 625,
+      "afio_mapr": "0x2000004",
+      "gpiob_crl": "0x8b000088",
+      "gpiob_crh": "0x33380077",
+      "instructions": 2212,
+      "stack_bytes": 184
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "compiled_control_path",
+      "passed": true,
+      "fault": 0,
+      "instructions": 4055,
+      "stack_bytes": 376,
+      "note": "Instruction count is not Cortex-M3 cycle timing or nested-ISR stack proof"
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "serial_error_mid_poll_None",
+      "passed": true,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": null
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "serial_error_mid_poll_3",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 3
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "serial_error_mid_poll_9",
+      "passed": false,
+      "accepted_output_commands": [
+        1
+      ],
+      "receiver_error_at_byte": 9
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_0",
+      "passed": true,
+      "requested_fault": 0,
+      "fault": 0
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_1",
+      "passed": true,
+      "requested_fault": 1,
+      "fault": 1
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_2",
+      "passed": true,
+      "requested_fault": 2,
+      "fault": 2
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_64",
+      "passed": true,
+      "requested_fault": 64,
+      "fault": 64
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_128",
+      "passed": true,
+      "requested_fault": 128,
+      "fault": 128
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_256",
+      "passed": true,
+      "requested_fault": 256,
+      "fault": 256
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "emergency_stop_512",
+      "passed": true,
+      "requested_fault": 512,
+      "fault": 512
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "nmi_during_output_enable_store",
+      "passed": false,
+      "moe": true,
+      "enabled_channels": 85,
+      "fault": 128
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "normal_stop_then_restart",
+      "passed": true,
+      "moe": true,
+      "enabled_channels": 85
+    },
+    {
+      "profile": "MaxPower67_R20k_L47",
+      "case": "foreground_status_stack",
+      "passed": true,
+      "instructions": 26262,
+      "stack_bytes": 1336,
+      "note": "One foreground status path; OLED transport stubbed; interrupts not nested"
+    }
+  ],
+  "runner_sha256": "e3763fbb340657bdaf93761d3a3502ba6061ed988cea08c91aa1fa9563ad659f",
+  "checks": 86,
+  "failures": 24,
+  "elf_sha256": {
+    "BringUp": "7511f233d8f050aa54bd9afeaf1fd7f10b0fb384ecc9063cb7cf6df0b982801c",
+    "Control": "11ea0f407cee8204e3fd3fcbc77b374421ff62043b29f2eaebd1f4c7cd434127",
+    "MaxPower": "4dc1f7faa004b5981563f14753e53f1e227605732e7782431c75099ec0cd9b21",
+    "MaxPower67_R20k_L47": "7e836ba79b7baeb41d7a7850163be3a173d01ab3d4170c6f0ac34caec0268ea4"
+  }
+}

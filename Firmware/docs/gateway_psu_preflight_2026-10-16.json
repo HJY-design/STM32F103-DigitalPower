@@ -1,0 +1,17 @@
+{
+  "id": "9987b22b0215308b97e36c2cb5cbd3aa",
+  "filename": "psu-bringup-20261016.hex",
+  "target": "f103",
+  "sha256": "eeca9f9624480f8eebf21b56e10dfb704bcd3a25d9053e6c6242068280c487b8",
+  "utc": "2026-10-16T13:56:07Z",
+  "uptime": 724.766543,
+  "bytes": 52137,
+  "state": "validated",
+  "format": "hex",
+  "dry_run": true,
+  "api_version": 1,
+  "ok": true,
+  "code": "ok",
+  "history_saved": true,
+  "activity_sequence": 38
+}

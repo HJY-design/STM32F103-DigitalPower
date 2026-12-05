@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-03",
+  "hardware_tested": false,
+  "conditions": {
+    "vin_mv": 20000,
+    "vdda_mv": 3338,
+    "temperature_c": 25,
+    "command_equals_voltage_set": true,
+    "input_total_max_mw": 67000,
+    "aux_reserve_mw": 1500,
+    "input_loop_headroom_mw": 500,
+    "assumed_efficiency_permille": 920
+  },
+  "profiles": {
+    "MaxPower": {
+      "test": "tests_maxpower",
+      "r39_ohm": 16000,
+      "l_nominal_nh": 22000,
+      "l_min_nh": 17600,
+      "pd_current_ma": 3000,
+      "csv_sha256": "5f933314990fcbcbf4d8b217188022e9b2d233e416831d5d6a68997f44bef3ba",
+      "max_curve_row": {
+        "voltage_mv": 19800,
+        "output_ma": 2370,
+        "output_mw": 46926,
+        "input_budget_mw": 58500,
+        "output_budget_mw": 53820,
+        "trip_ma": 3851,
+        "peak_budget_ma": 3351,
+        "ripple_high_ma": 934
+      }
+    },
+    "MaxPower67_R20k_L47": {
+      "test": "tests_fullpower",
+      "r39_ohm": 20000,
+      "l_nominal_nh": 47000,
+      "l_min_nh": 37600,
+      "pd_current_ma": 3350,
+      "csv_sha256": "1b0b87aae7a216936f2a0909ffb1c7075927b452d5eb699597fe08587682c837",
+      "max_curve_row": {
+        "voltage_mv": 18400,
+        "output_ma": 3275,
+        "output_mw": 60260,
+        "input_budget_mw": 65500,
+        "output_budget_mw": 60260,
+        "trip_ma": 5563,
+        "peak_budget_ma": 5063,
+        "ripple_high_ma": 554
+      }
+    }
+  },
+  "efficiency_scenarios": [
+    {
+      "input_total_w": 60,
+      "eta_assumed": 0.9,
+      "ideal_after_aux_w": 52.65,
+      "with_input_loop_headroom_w": 52.2
+    },
+    {
+      "input_total_w": 60,
+      "eta_assumed": 0.92,
+      "ideal_after_aux_w": 53.82,
+      "with_input_loop_headroom_w": 53.36
+    },
+    {
+      "input_total_w": 60,
+      "eta_assumed": 0.95,
+      "ideal_after_aux_w": 55.575,
+      "with_input_loop_headroom_w": 55.1
+    },
+    {
+      "input_total_w": 67,
+      "eta_assumed": 0.9,
+      "ideal_after_aux_w": 58.95,
+      "with_input_loop_headroom_w": 58.5
+    },
+    {
+      "input_total_w": 67,
+      "eta_assumed": 0.92,
+      "ideal_after_aux_w": 60.26,
+      "with_input_loop_headroom_w": 59.8
+    },
+    {
+      "input_total_w": 67,
+      "eta_assumed": 0.95,
+      "ideal_after_aux_w": 62.225,
+      "with_input_loop_headroom_w": 61.75
+    }
+  ]
+}

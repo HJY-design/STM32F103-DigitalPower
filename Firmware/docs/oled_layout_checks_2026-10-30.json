@@ -1,0 +1,130 @@
+{
+  "date": "2026-10-30",
+  "scope": "Actual compiled Cortex-M3 display code executed in Unicorn; layout previews and arithmetic checks only",
+  "runner_sha256": "e9e930cfb540806268043c52cc51701a16e8859ee1b31e67c92347eb1dffa31d",
+  "keil_bringup_axf_sha256": "bea925031a7e519dfc85efd3af648c910845d4e5391502d9b1fa4b18be5ec8d1",
+  "results": [
+    {
+      "page": 0,
+      "preview": "preview_main64.png",
+      "instructions": 27483,
+      "stack_bytes": 684,
+      "real_panel_test": false,
+      "power": {
+        "pin_mw": 0,
+        "pout_mw": 0,
+        "loss_mw": 0,
+        "efficiency_pct": 0,
+        "available": 0,
+        "efficiency_valid": 0
+      }
+    },
+    {
+      "page": 1,
+      "preview": "preview_info64.png",
+      "instructions": 33610,
+      "stack_bytes": 684,
+      "real_panel_test": false,
+      "power": {
+        "pin_mw": 0,
+        "pout_mw": 0,
+        "loss_mw": 0,
+        "efficiency_pct": 0,
+        "available": 0,
+        "efficiency_valid": 0
+      }
+    },
+    {
+      "page": 0,
+      "preview": "preview_power64.png",
+      "instructions": 48460,
+      "stack_bytes": 684,
+      "real_panel_test": false,
+      "power": {
+        "pin_mw": 6000,
+        "pout_mw": 5000,
+        "loss_mw": 1000,
+        "efficiency_pct": 83,
+        "available": 1,
+        "efficiency_valid": 1
+      }
+    },
+    {
+      "page": 0,
+      "preview": "preview_light64.png",
+      "instructions": 47921,
+      "stack_bytes": 684,
+      "real_panel_test": false,
+      "power": {
+        "pin_mw": 600,
+        "pout_mw": 500,
+        "loss_mw": 0,
+        "efficiency_pct": 0,
+        "available": 1,
+        "efficiency_valid": 0
+      }
+    },
+    {
+      "page": 0,
+      "preview": "preview_excess64.png",
+      "instructions": 49485,
+      "stack_bytes": 684,
+      "real_panel_test": false,
+      "power": {
+        "pin_mw": 6000,
+        "pout_mw": 7500,
+        "loss_mw": 0,
+        "efficiency_pct": 0,
+        "available": 1,
+        "efficiency_valid": 0
+      }
+    },
+    {
+      "long_key1_page": 1,
+      "power_request_created": false
+    }
+  ],
+  "physical_base_64_layout_confirmed_by_user": true,
+  "new_power_ui_flash_verified": true,
+  "full_power_hardware_tested": false,
+  "manual_off_state_test": {
+    "source_voltage_v": 15.5,
+    "vin_pwr_v": 14.7,
+    "unloaded_output_v": 1.28,
+    "output_load_ohm": 4700,
+    "output_load_rating_w": 0.25,
+    "loaded_output_v_reported": 0.2,
+    "observation_basis": "User multimeter readings; does not establish MOS switching or dynamic protection performance",
+    "load_current_ua_calculated": 42.5531914893617,
+    "load_power_uw_calculated": 8.510638297872342
+  },
+  "bringup_hex_sha256": "6c2d668d27d23459751f1f20ca60bfd32e1d035055476257eb524628d6cd0de0",
+  "post_flash_static_check": {
+    "control_ms_readings": [
+      10360,
+      11367
+    ],
+    "fast_faults": 0,
+    "main_pwm_moe": false,
+    "input_enable_pa15": false,
+    "measurement": {
+      "vout_mv": 226,
+      "iout_ma": 24,
+      "vin_mv": 14529,
+      "iin_ma": -16,
+      "temperature_centic": 2763,
+      "vdda_mv": 3363
+    },
+    "measurement_valid": true,
+    "observation_scope": "Static BringUp state; no main PWM or full-power switching test"
+  },
+  "record_scope_note": "Original compiled UI previews and early BringUp physical checks; hashes retained for those historical observations, not the latest board image.",
+  "later_uart_priority_fix": {
+    "bringup_hex_sha256": "82d98a5150dbc02acdbf764cd0efc74480bbe8cf5b410bf38de0f797bdb4cd4a",
+    "flash_verified": true,
+    "burst_status_and_raw_queries_each": 10,
+    "rxerr": 0,
+    "txdrop": 0
+  },
+  "current_board_test_record": "bench_checks_2026-10-30.json"
+}

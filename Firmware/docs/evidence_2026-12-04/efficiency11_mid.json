@@ -1,0 +1,70 @@
+{
+  "source": "efficiency11_mid.txt",
+  "method": "time-weighted paired serial V*I, three consecutive 10s windows after 5s",
+  "measurement_scope": "board main path only; auxiliary power excluded; coarse current calibration",
+  "duration_s": 37.6,
+  "windows": [
+    {
+      "start_s": 5,
+      "end_s": 15,
+      "samples": 35,
+      "pin_main_w": 23.481180569112603,
+      "pout_w": 22.40322793022458,
+      "efficiency_percent": 95.40929113118796,
+      "vin_mean_v": 19.748733888819206,
+      "vout_mean_v": 23.085744494195243,
+      "vout_range_v": [
+        21.93,
+        23.939
+      ],
+      "board_temperature_range_c": [
+        27.79,
+        28.34
+      ]
+    },
+    {
+      "start_s": 15,
+      "end_s": 25,
+      "samples": 34,
+      "pin_main_w": 23.561468547921756,
+      "pout_w": 22.867642080645115,
+      "efficiency_percent": 97.05524948130689,
+      "vin_mean_v": 19.747355954059312,
+      "vout_mean_v": 23.270401082671455,
+      "vout_range_v": [
+        22.44,
+        24.016
+      ],
+      "board_temperature_range_c": [
+        28.02,
+        28.61
+      ]
+    },
+    {
+      "start_s": 25,
+      "end_s": 35,
+      "samples": 35,
+      "pin_main_w": 23.608841383374077,
+      "pout_w": 22.69512288043633,
+      "efficiency_percent": 96.12976135465415,
+      "vin_mean_v": 19.74441149175083,
+      "vout_mean_v": 23.07994476207895,
+      "vout_range_v": [
+        21.854,
+        23.787
+      ],
+      "board_temperature_range_c": [
+        27.85,
+        28.74
+      ]
+    }
+  ],
+  "average": {
+    "pin_main_w": 23.550496833469484,
+    "pout_w": 22.65533096376868,
+    "efficiency_percent": 96.1989512321939
+  },
+  "all_sample_fault_codes": [
+    0
+  ]
+}

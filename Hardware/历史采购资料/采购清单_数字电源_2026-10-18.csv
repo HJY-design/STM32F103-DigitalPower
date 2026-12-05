@@ -1,0 +1,54 @@
+﻿# 本次修正,CN1 被误排除，已改并补入“连接器与端子”；排除规则仅匹配完整 R+数字、C+数字位号，CN、CP 等多字母前缀不排除。,,,
+# 数据来源文件,Netlist_Schematic1_2026-10-15.net；Netlist_Schematic1_2026-10-15.enet,,,
+# 辅助核对文件,Altium_数字电源_2026-10-16.zip（只读核对，不覆盖指定网表）；原理图终检_2026-10-15.md,,,
+# 生成时间,2026-10-18 02:30:44 GMT−4（America/New_York）,,,
+# 条目数,25（采购主表，L2/L3 因冲突分行）,,,
+# 采购总数量,42 个（单板、含待确认条目，不含辅助包新增项）,,,
+# 排除说明,已排除电阻与电容共 86 个位号,,,
+# BOM 标志,采购主表全部为 Add into BOM=yes,,,
+# 读取与核对,两文件均通过 UTF-8 严格解码；采购相关位号、型号、封装、BOM 标志逐条相符；不以中文乱码注释推断物料。,,,
+# 统计口径,型号保留 NET 的 PARTTYPE；仅在为空时使用 Device/Symbol 的可读名称。封装保留 FOOTPRINT 原文，不用供应商封装名替换。ENET 的 Device/Symbol 库 ID 不当作型号，使用 DeviceName、FootprintName 核对显示名称。,,,
+# 统计口径,仅将完整的 R+数字、C+数字位号作为电阻/电容排除；CN、CP 等多字母前缀不排除；已排除位号不在正文、附表或末尾重新列出。,,,
+# 统计口径,按类别、型号、封装合并相同物料；L2、L3 的 Value 不同且有冲突，特意分成两条，型号原文均不改。条目数包含这两条。,,,
+# 统计口径,数量为一块板的唯一位号数，每位号计 1 个，未加备料。NET 与 ENET 是同一设计的两种导出，不叠加数量；所纳入位号未发现重复或 A/B 单元重复记录，多通道 IC 不按内部通道数重复采购。,,,
+# 统计口径,所纳入的 42 个位号均为 Add into BOM=yes，Component Kind=Standard。未发现型号字段或封装字段完全为空；通用模块名称和冲突字段另见“待确认”。,,,
+# 统计口径,温度传感器归“传感器”；电流检测放大器归“芯片(IC)”；OLED 模块、指示 LED 和保险丝归“其他”。,,,
+,,,,
+类别,型号,封装,数量,位号
+芯片(IC),STM32F103C8T6,LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL,1,U1
+芯片(IC),CH224K,ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP,1,U2
+芯片(IC),INA240A2PWR,TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL,2,U3、U4
+芯片(IC),U3216C,SOP-8_L5.0-W4.0-P1.27-LS6.0-BL,2,U5、U6
+芯片(IC),LMR54410DBVR,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,2,U8、U9
+芯片(IC),LM393LVDR,SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL,1,U10
+功率器件(MOSFET/IGBT/二极管),SS54_C7420369,SMA_L4.3-W2.6-LS5.0-FD,6,D1、D2、D3、D4、D5、D6
+功率器件(MOSFET/IGBT/二极管),BZT52C10_C53058752,SOD-123_L2.7-W1.6-LS3.7-RD-1,1,D7
+功率器件(MOSFET/IGBT/二极管),HSBB6066,PDFN3333-8_L3.1-W3.2-P0.65-LS3.4-BL_1,4,Q1、Q2、Q3、Q4
+功率器件(MOSFET/IGBT/二极管),FDS4685_C5197353,SO-8_L4.9-W3.9-P1.27-LS6.0-BL,1,Q5
+功率器件(MOSFET/IGBT/二极管),BSN20_C116157,SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR,1,Q6
+电感与磁珠,XR1365-220M,IND-SMD_L13.5-W12.6_YSPI1335T-1R0M,1,L1
+电感与磁珠,PCR0650-330-M,IND-SMD_L7.5-W6.6,1,L2
+电感与磁珠,PCR0650-330-M,IND-SMD_L7.5-W6.6,1,L3
+晶振,XL2EL89COI-KPIYLC-8M,CRYSTAL-SMD_4P-L3.2-W2.5-BL,1,X1
+连接器与端子,XT30PW-M30.G.Y,CONN-TH_XT30PW-M,1,CN1
+连接器与端子,DC-005-5A-2.0,DC-IN-TH_DC-005-5A-2.0,1,DC1
+连接器与端子,LAIL-PZ2.54-3P-L,HDR-TH_3P-P2.54-V-M-1,2,H1、H2
+连接器与端子,TYPE-C 16PIN 2MD(073),USB-C-SMD_TYPE-C-16PIN-2MD-073,1,USB1
+连接器与端子,906-162A1011D10200,USB-A-TH_4P-P1.40-V-F-C39416,1,USB2
+开关与按键,TS-1089S-02526,SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1,6,SW1、SW2、SW3、SW4、SW5、SW6
+传感器,TMP236A4DCKT,SC-70-5_L2.0-W1.3-P0.65-LS2.1-BR,1,U11
+其他,SMD1812-200-30,F1812,1,F1
+其他,GL0603UG01,LED0603-RD,1,LED1
+其他,1.3OLED,1.3OLED,1,U7
+,,,,
+# 未纳入统计,在按完整 R+数字、C+数字位号排除后的指定网表范围内，未发现 Add into BOM=no，也未发现可明确识别为独立测试点、标记或跳线的位号，故无额外剔除项。已排除位号仅在开头报告总数，不在本节列出。,,,
+,,,,
+# 待确认,以下为说明行，不纳入采购条目数和数量。,,,
+# 待确认,指定网表有 L2、L3；10 月 16 日 ZIP 的 Schematic1/P1.schdoc 中未见这两个位号，新增 L4、U12、U13、H3。两版本范围不一致。此次采购数量仍只来自指定 NET/ENET，辅助包新增项不并入；需确认下单对应的工程版本，若按 10 月 16 日实板采购，应重新导出对应网表。 先确认采购版本；下列辅助包新增项仅作版本差异提示，不是采购条目。,,,
+# 待确认：辅助包新增项（未计入）,1239AS-H-100M=P2,L1008；Add into BOM=yes,,L4
+# 待确认：辅助包新增项（未计入）,YSPI0530TP-330M,IND-SMD_L5.2-W5.2_YSPI0530；Add into BOM=yes,,U12
+# 待确认：辅助包新增项（未计入）,XT60PW-F,TH_2P-XT60PW-F；Add into BOM=yes,,U13
+# 待确认：辅助包新增项（未计入）,LAIL-PZ2.54-5PX2-L,CONN-TH_LAIL-PZ2.54-5PX2-L；Add into BOM=yes,,H3
+# 待确认,L3 的 PARTTYPE/Device/Manufacturer Part 均为 PCR0650-330-M，Value=10uH，但 LCSC Part Name=33μH ±20% 3A；L2 同料号、同封装，Value=33uH。 确认 L3 的实际电感值、完整采购型号与封装。主表分行保留原值，不能据两行相同料号直接订购两个相同电感。,,,L3（同时涉及 L2）
+# 待确认,PARTTYPE/Device/Symbol=TMP236A4DCKT；Name/Manufacturer Part=TMP236A2DCKR。10 月 16 日 ZIP 同样保留该冲突。 确认采用 TMP236A4DCKT 还是 TMP236A2DCKR；主表按要求保留 PARTTYPE，不替用户选型。,,,U11
+# 待确认,PARTTYPE/Device/Symbol 与 FOOTPRINT 都只有通用名 1.3OLED，无 Manufacturer Part 或供应商订货号。已有终检文档也要求核对实物模块。 确认完整模块型号、控制器、分辨率、接口顺序、孔距和外形；当前名称不足以确定可直接购买且机械兼容的模块。,,,U7
